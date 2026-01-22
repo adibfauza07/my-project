@@ -36,11 +36,9 @@ Sistem monitoring Quality Control (QC) berbasis web yang dirancang untuk mengelo
 
 🚀 Instalasi Lokal
 1. Clone Repository:
-Bash
 git clone [https://github.com/username/qc-system.git](https://github.com/username/qc-system.git)
 
 2. Konfigurasi Database: Buka config/database_master.php dan sesuaikan IP Server serta Nama Database dengan lingkungan kamu.
-
 PHP
 $config = [
     'p1' => ['host' => '192.168.0.4', 'db' => 'msData'],
@@ -51,7 +49,7 @@ $config = [
 
 4. Akses: Buka http://localhost/qc di browser kamu.
 
-💡 Highlight Kode: Centralized Connection
+## 💡 Highlight Kode: Centralized Connection
 Saya mengimplementasikan fungsi query tunggal q() untuk menyederhanakan penulisan query di seluruh aplikasi:
 
 PHP
