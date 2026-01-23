@@ -34,26 +34,5 @@ Sistem monitoring Quality Control (QC) berbasis web yang dirancang untuk mengelo
 ├── index.php                # Kontroler utama aplikasi
 └── login.php                # Autentikasi user & seleksi plant
 
-## 🚀 Instalasi Lokal
-* **Clone Repository:**
-git clone [https://github.com/username/qc-system.git](https://github.com/username/qc-system.git)
-
-* **Konfigurasi Database:** Buka config/database_master.php dan sesuaikan IP Server serta Nama Database dengan lingkungan kamu.
-PHP
-$config = [
-    'p1' => ['host' => '192.168.0.4', 'db' => 'msData'],
-    'p2' => ['host' => '192.168.0.9', 'db' => 'msdata']
-];
-
-* **Jalankan di XAMPP:* Pastikan ekstensi php_sqlsrv sudah aktif di php.ini kamu.
-
-* **Akses:** Buka http://localhost/qc di browser kamu.
-
-## 💡 Highlight Kode: Centralized Connection
-Saya mengimplementasikan fungsi query tunggal q() untuk menyederhanakan penulisan query di seluruh aplikasi:
-
-PHP
-// Cukup panggil fungsi ini di halaman manapun
-$data = q("SELECT * FROM table_name WHERE id = ?", [$id]);
 
 Developed with ❤️ by Adib Fauza
